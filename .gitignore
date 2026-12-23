@@ -1,0 +1,11 @@
+# ملفات نظام وتحرير
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# مخرجات تصدير محلية
+*.mp4
+*.webm
+*.gif
+arabic-motion-tool.html
